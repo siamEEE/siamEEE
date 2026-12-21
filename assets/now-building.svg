@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Now building: neural-network accelerator on the AMD Kria KR260, private repository in progress">
+<rect x="1" y="1" width="1198" height="298" rx="20" fill="#0d1117" stroke="#2a3441" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="44" y="56" fill="#e3a04f" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700">U0 · CAPSTONE · NOW BUILDING</text>
+<rect x="872.4000000000001" y="34" width="287.59999999999997" height="30" rx="15" fill="#2a2110" stroke="#5c4519"/><circle cx="889.4000000000001" cy="49" r="5" fill="#f5c27a"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="902.4000000000001" y="54" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14">private · opens with results</text>
+<text x="42" y="104" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="700">Neural-Network Accelerator on AMD Kria KR260</text>
+<text x="44" y="144" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18">INT8 accelerator for real-time engineering-signal inference: fixed-point</text>
+<text x="44" y="171" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18">datapaths, PS-PL partitioning, AXI/DMA data movement, HLS first and then</text>
+<text x="44" y="198" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18">hand-written RTL under the same contract, deployed end to end on the board.</text>
+<text x="44" y="225" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18">Undergraduate capstone. The repository opens with verified results.</text>
+<rect x="44" y="238" width="106.0" height="30" rx="7" fill="#161f2c" stroke="#2a3441"/><text x="97.0" y="258.5" fill="#38d0ff" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" text-anchor="middle">Kria KR260</text>
+<rect x="160.0" y="238" width="97.39999999999999" height="30" rx="7" fill="#161f2c" stroke="#2a3441"/><text x="208.7" y="258.5" fill="#38d0ff" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" text-anchor="middle">Vitis HLS</text>
+<rect x="267.4" y="238" width="114.6" height="30" rx="7" fill="#161f2c" stroke="#2a3441"/><text x="324.7" y="258.5" fill="#38d0ff" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" text-anchor="middle">Verilog RTL</text>
+<rect x="392.0" y="238" width="97.39999999999999" height="30" rx="7" fill="#161f2c" stroke="#2a3441"/><text x="440.7" y="258.5" fill="#38d0ff" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" text-anchor="middle">AXI / DMA</text>
+<rect x="499.4" y="238" width="54.4" height="30" rx="7" fill="#161f2c" stroke="#2a3441"/><text x="526.6" y="258.5" fill="#38d0ff" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14" text-anchor="middle">INT8</text>
+<line x1="916" y1="129" x2="1082" y2="129" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="953" y1="92" x2="953" y2="258" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="916" y1="159" x2="1082" y2="159" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="983" y1="92" x2="983" y2="258" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="916" y1="189" x2="1082" y2="189" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="1013" y1="92" x2="1013" y2="258" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="916" y1="219" x2="1082" y2="219" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="1043" y1="92" x2="1043" y2="258" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="916" y1="249" x2="1082" y2="249" stroke="#1d3b4f" stroke-width="2"/>
+<line x1="1073" y1="92" x2="1073" y2="258" stroke="#1d3b4f" stroke-width="2"/>
+<rect x="940" y="116" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></rect>
+<rect x="970" y="116" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.18s" repeatCount="indefinite"/></rect>
+<rect x="1000" y="116" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.36s" repeatCount="indefinite"/></rect>
+<rect x="1030" y="116" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.54s" repeatCount="indefinite"/></rect>
+<rect x="1060" y="116" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.72s" repeatCount="indefinite"/></rect>
+<rect x="940" y="146" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.18s" repeatCount="indefinite"/></rect>
+<rect x="970" y="146" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.36s" repeatCount="indefinite"/></rect>
+<rect x="1000" y="146" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.54s" repeatCount="indefinite"/></rect>
+<rect x="1030" y="146" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.72s" repeatCount="indefinite"/></rect>
+<rect x="1060" y="146" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.90s" repeatCount="indefinite"/></rect>
+<rect x="940" y="176" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.36s" repeatCount="indefinite"/></rect>
+<rect x="970" y="176" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.54s" repeatCount="indefinite"/></rect>
+<rect x="1000" y="176" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.72s" repeatCount="indefinite"/></rect>
+<rect x="1030" y="176" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.90s" repeatCount="indefinite"/></rect>
+<rect x="1060" y="176" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.08s" repeatCount="indefinite"/></rect>
+<rect x="940" y="206" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.54s" repeatCount="indefinite"/></rect>
+<rect x="970" y="206" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.72s" repeatCount="indefinite"/></rect>
+<rect x="1000" y="206" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.90s" repeatCount="indefinite"/></rect>
+<rect x="1030" y="206" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.08s" repeatCount="indefinite"/></rect>
+<rect x="1060" y="206" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.26s" repeatCount="indefinite"/></rect>
+<rect x="940" y="236" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.72s" repeatCount="indefinite"/></rect>
+<rect x="970" y="236" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="0.90s" repeatCount="indefinite"/></rect>
+<rect x="1000" y="236" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.08s" repeatCount="indefinite"/></rect>
+<rect x="1030" y="236" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.26s" repeatCount="indefinite"/></rect>
+<rect x="1060" y="236" width="26" height="26" rx="4" fill="#15202e" stroke="#2a3441"><animate attributeName="fill" values="#15202e;#1f6f8b;#15202e" keyTimes="0;0.15;0.4" dur="2.6s" begin="1.44s" repeatCount="indefinite"/></rect>
+<text x="1007.0" y="290" fill="#8b949e" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">INT8 MAC array</text>
+<text x="906" y="134" fill="#3ddc84" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">act →</text>
+<text x="953" y="84" fill="#3ddc84" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">w ↓</text>
+</svg>

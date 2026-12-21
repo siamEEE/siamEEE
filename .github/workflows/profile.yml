@@ -1,0 +1,50 @@
+# Redraws the two live images of the profile README and publishes them to the
+# `output` branch, so the default branch only ever holds hand-made commits.
+#   datasheet.svg     public repos, stars, followers, contributions (scripts/datasheet.py)
+#   snake-*.svg       contribution-graph snake (Platane/snk)
+name: profile
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 21 * * *"        # daily, 03:17 in Dhaka
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Datasheet with live numbers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          python scripts/datasheet.py dist/datasheet.svg
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#38d0ff
+            dist/snake-light.svg?color_snake=#e3a04f
+
+      - name: Publish to the output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Redraw profile images"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

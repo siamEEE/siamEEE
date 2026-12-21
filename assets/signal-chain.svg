@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Toolchain from model to RTL, FPGA, silicon, RF and edge devices">
+<rect width="1200" height="250" rx="18" fill="#0d1117" stroke="#2a3441" stroke-width="1.5"/>
+<text x="28" y="30" fill="#8b949e" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="13">// signal chain: one idea, carried from equation to hardware</text>
+<path d="M30.5 134.0 H1169.5" stroke="#1d3b4f" stroke-width="4"/>
+<path d="M30.5 134.0 H1169.5" stroke="#38d0ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="40 1400"><animate attributeName="stroke-dashoffset" from="1440" to="0" dur="4s" repeatCount="indefinite"/></path>
+<rect x="58.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="58.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="91.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="91.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="123.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="123.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="156.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="156.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="188.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="188.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="44.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="58.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="196.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">01</text>
+<text x="127.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">MODEL</text>
+<text x="127.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">MATLAB · Simulink</text>
+<text x="127.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Python · NumPy</text>
+<text x="127.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">golden vectors</text>
+<circle cx="127.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="0.55s" repeatCount="indefinite"/></circle>
+<rect x="247.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="247.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="280.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="280.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="312.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="312.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="345.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="345.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="377.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="377.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="233.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="247.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="385.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">02</text>
+<text x="316.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">RTL</text>
+<text x="316.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Verilog</text>
+<text x="316.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">ModelSim · Icarus</text>
+<text x="316.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">cocotb testbenches</text>
+<circle cx="316.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="1.13s" repeatCount="indefinite"/></circle>
+<rect x="436.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="436.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="469.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="469.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="501.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="501.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="534.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="534.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="566.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="566.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="422.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="436.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="574.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">03</text>
+<text x="505.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">FPGA</text>
+<text x="505.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Vivado · Gowin EDA</text>
+<text x="505.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Vitis HLS</text>
+<text x="505.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Catapult HLS</text>
+<circle cx="505.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="1.71s" repeatCount="indefinite"/></circle>
+<rect x="625.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="625.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="658.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="658.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="690.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="690.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="723.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="723.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="755.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="755.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="611.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="625.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="763.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">04</text>
+<text x="694.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">SILICON</text>
+<text x="694.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">OpenLane · SKY130</text>
+<text x="694.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">Innovus · Virtuoso</text>
+<text x="694.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">KLayout</text>
+<circle cx="694.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="2.29s" repeatCount="indefinite"/></circle>
+<rect x="814.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="814.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="847.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="847.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="879.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="879.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="912.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="912.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="944.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="944.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="800.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="814.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="952.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">05</text>
+<text x="883.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">RF · CIRCUIT</text>
+<text x="883.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">CST Studio</text>
+<text x="883.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">LTspice</text>
+<text x="883.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">KiCad</text>
+<circle cx="883.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="2.87s" repeatCount="indefinite"/></circle>
+<rect x="1003.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="1003.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="1036.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="1036.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="1068.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="1068.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="1101.0" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="1101.0" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="1133.5" y="42" width="8" height="9" fill="#e3a04f" opacity="0.8"/><rect x="1133.5" y="217" width="8" height="9" fill="#e3a04f" opacity="0.8"/>
+<rect x="989.5" y="50" width="166" height="168" rx="10" fill="#151c27" stroke="#2a3441" stroke-width="1.5"/>
+<circle cx="1003.5" cy="64" r="3.5" fill="#4b5563"/>
+<text x="1141.5" y="72" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="end">06</text>
+<text x="1072.5" y="104" fill="#f5c27a" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="700" text-anchor="middle">ML · EDGE</text>
+<text x="1072.5" y="142" fill="#e6edf3" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">ResNet · YOLO</text>
+<text x="1072.5" y="166" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">INT8 quantization</text>
+<text x="1072.5" y="190" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" text-anchor="middle">ESP32-S3 · TinyML</text>
+<circle cx="1072.5" cy="200" r="4" fill="#3ddc84" opacity="0.2"><animate attributeName="opacity" values="0.2;1;0.2" keyTimes="0;0.5;1" dur="4s" begin="3.45s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Juhaer Mahtab, siamEEE. The waveform spells SIAM as a serial bitstream.">
+<defs>
+  <clipPath id="frame"><rect width="1200" height="360" rx="20"/></clipPath>
+  <radialGradient id="g1" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#38d0ff" stop-opacity="0.13"/><stop offset="1" stop-color="#38d0ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0.1" cy="1" r="0.55"><stop offset="0" stop-color="#e3a04f" stop-opacity="0.10"/><stop offset="1" stop-color="#e3a04f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3a04f"/><stop offset="0.5" stop-color="#38d0ff"/><stop offset="1" stop-color="#9a8cff"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe9ff"/></linearGradient>
+  <filter id="glow" x="-5%" y="-60%" width="110%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="360" fill="#07090e"/>
+<rect width="1200" height="360" fill="url(#g1)"/>
+<rect width="1200" height="360" fill="url(#g2)"/>
+<text x="58" y="130" fill="url(#name)" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-1.5">Juhaer Mahtab</text>
+<text x="64" y="176" fill="#8b949e" font-family="'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24">I design hardware, <tspan fill="#e6edf3">from the equation to the silicon.</tspan></text>
+<text x="1124" y="70" fill="#e3a04f" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="18" text-anchor="end">@siamEEE</text><rect x="1130" y="54" width="9" height="20" fill="#3ddc84"><animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="231.8" y="246" fill="#e6edf3" fill-opacity="0.85" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700" text-anchor="middle">S</text>
+<text x="231.8" y="326" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">0x53</text>
+<path d="M136.6 252 H327.0" stroke="#2a3441" stroke-width="1"/>
+<text x="477.3" y="246" fill="#e6edf3" fill-opacity="0.85" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700" text-anchor="middle">I</text>
+<text x="477.3" y="326" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">0x49</text>
+<path d="M382.1 252 H572.5" stroke="#2a3441" stroke-width="1"/>
+<text x="722.7" y="246" fill="#e6edf3" fill-opacity="0.85" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700" text-anchor="middle">A</text>
+<text x="722.7" y="326" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">0x41</text>
+<path d="M627.5 252 H817.9" stroke="#2a3441" stroke-width="1"/>
+<text x="968.2" y="246" fill="#e6edf3" fill-opacity="0.85" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16" font-weight="700" text-anchor="middle">M</text>
+<text x="968.2" y="326" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12" text-anchor="middle">0x4D</text>
+<path d="M873.0 252 H1063.4" stroke="#2a3441" stroke-width="1"/>
+<path d="M60 262 V262 H84.5 V262 H109.1 V300 H133.6 V262 H158.2 V262 H182.7 V300 H207.3 V300 H231.8 V262 H256.4 V300 H280.9 V262 H305.5 V300 H330.0 V262 H354.5 V300 H379.1 V262 H403.6 V300 H428.2 V300 H452.7 V262 H477.3 V300 H501.8 V300 H526.4 V262 H550.9 V300 H575.5 V262 H600.0 V300 H624.5 V262 H649.1 V300 H673.6 V300 H698.2 V300 H722.7 V300 H747.3 V300 H771.8 V262 H796.4 V300 H820.9 V262 H845.5 V300 H870.0 V262 H894.5 V300 H919.1 V262 H943.6 V262 H968.2 V300 H992.7 V300 H1017.3 V262 H1041.8 V300 H1066.4 V262 H1090.9 V262 H1115.5 V262 H1140.0" fill="none" stroke="url(#wire)" stroke-width="2" stroke-opacity="0.35" stroke-linejoin="round"/>
+<path d="M60 262 V262 H84.5 V262 H109.1 V300 H133.6 V262 H158.2 V262 H182.7 V300 H207.3 V300 H231.8 V262 H256.4 V300 H280.9 V262 H305.5 V300 H330.0 V262 H354.5 V300 H379.1 V262 H403.6 V300 H428.2 V300 H452.7 V262 H477.3 V300 H501.8 V300 H526.4 V262 H550.9 V300 H575.5 V262 H600.0 V300 H624.5 V262 H649.1 V300 H673.6 V300 H698.2 V300 H722.7 V300 H747.3 V300 H771.8 V262 H796.4 V300 H820.9 V262 H845.5 V300 H870.0 V262 H894.5 V300 H919.1 V262 H943.6 V262 H968.2 V300 H992.7 V300 H1017.3 V262 H1041.8 V300 H1066.4 V262 H1090.9 V262 H1115.5 V262 H1140.0" fill="none" stroke="url(#wire)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2260" stroke-dashoffset="2260" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="2260;0;0;-2260" keyTimes="0;0.45;0.8;1" dur="7s" repeatCount="indefinite"/></path>
+<text x="60" y="338" fill="#4b5563" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="12">8N1 · LSB first</text>
+<rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="20" fill="none" stroke="#2a3441" stroke-width="1.5"/>
+</g></svg>
