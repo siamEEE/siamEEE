@@ -246,34 +246,6 @@ def ecg_art(x, y, w, h):
     return "".join(o)
 
 
-def pv_art(x, y, w, h):
-    """PV module under thermography: one cell runs hot and gets boxed."""
-    o = [f'<g clip-path="url(#t)"><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#0b1018"/>']
-    cols, rows, m = 6, 4, 16
-    cw, ch = (w - 2 * m) / cols, (h - 2 * m - 20) / rows
-    temp = [[0.20, 0.25, 0.22, 0.30, 0.24, 0.21], [0.26, 0.31, 0.28, 0.35, 0.27, 0.23],
-            [0.22, 0.28, 0.33, 0.95, 0.38, 0.25], [0.19, 0.23, 0.27, 0.36, 0.26, 0.20]]
-    def heat(t):
-        stops = [(0, (20, 30, 90)), (0.35, (40, 110, 170)), (0.6, (230, 160, 60)), (1, (255, 240, 200))]
-        for (t0, c0), (t1, c1) in zip(stops, stops[1:]):
-            if t <= t1:
-                f = (t - t0) / (t1 - t0)
-                return "#%02x%02x%02x" % tuple(round(a + (b - a) * f) for a, b in zip(c0, c1))
-        return "#fff0c8"
-    for r in range(rows):
-        for c in range(cols):
-            cx0, cy0 = x + m + c * cw, y + m + r * ch
-            o.append(f'<rect x="{cx0 + 2:.1f}" y="{cy0 + 2:.1f}" width="{cw - 4:.1f}" height="{ch - 4:.1f}" rx="3" fill="{heat(temp[r][c])}"/>')
-            o.append(f'<line x1="{cx0 + cw / 3:.1f}" y1="{cy0 + 4:.1f}" x2="{cx0 + cw / 3:.1f}" y2="{cy0 + ch - 4:.1f}" stroke="#000" stroke-opacity="0.18"/>'
-                     f'<line x1="{cx0 + 2 * cw / 3:.1f}" y1="{cy0 + 4:.1f}" x2="{cx0 + 2 * cw / 3:.1f}" y2="{cy0 + ch - 4:.1f}" stroke="#000" stroke-opacity="0.18"/>')
-    hx, hy = x + m + 3 * cw, y + m + 2 * ch
-    o.append(f'<rect x="{hx - 2:.1f}" y="{hy - 2:.1f}" width="{cw + 4:.1f}" height="{ch + 4:.1f}" fill="none" stroke="{GREEN}" stroke-width="2.5">'
-             f'<animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></rect>')
-    o.append(f'<text x="{hx:.1f}" y="{hy - 7:.1f}" fill="{GREEN}" font-family="{MONO}" font-size="11">hotspot 0.93</text>')
-    o.append(f'<text x="{x + w - 14}" y="{y + h - 10}" fill="{DIM}" font-family="{MONO}" font-size="12" text-anchor="end">EL + IR thermography</text></g>')
-    return "".join(o)
-
-
 # ================================================================ HONORS
 def honors():
     W, H = 1200, 330
@@ -367,10 +339,11 @@ if __name__ == "__main__":
          "Multi-scale ResNet fused with RR-interval features for beat classification on the MIT-BIH "
          "Arrhythmia Database. Presented at IEEE COMPAS 2026.",
          ["Python", "Deep learning", "MIT-BIH"], art=ecg_art)
-    card("card-pv.svg", "U4 · RESEARCH", "Deep Learning for PV Lifecycle Inspection", "manuscript in prep",
-         "Dual-modality defect inspection of photovoltaic modules from electroluminescence and infrared "
-         "thermography: classification, YOLO localization, Sobel preprocessing and cross-domain adaptation.",
-         ["Python", "YOLO", "EL + IR"], art=pv_art)
+    card("card-pv.svg", "U4 · RESEARCH", "PV Inspection Robustness", "manuscript in prep",
+         "Does high test accuracy survive a change of data? ConvNeXt on EL images (grouped CV costs "
+         "9.9 F1 points; mono↔poly transfer with CORAL and DANN) and EfficientNet on IR thermography "
+         "with five intensity/Sobel inputs.",
+         ["PyTorch", "ConvNeXt", "DANN", "EL + IR"], img=os.path.join(src, "pv_transfer.jpg"))
     card("card-edge.svg", "U5 · EMBEDDED", "ESP32 Edge Vision Inventory", "live demo Dec 2026",
          "One ESP32-S3 camera, two inference paths: on-device INT8 TinyML scene classification and "
          "laptop-GPU YOLO11n detection across 61 component classes, with a browser dashboard over USB.",

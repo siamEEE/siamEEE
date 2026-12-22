@@ -33,7 +33,7 @@ I work on digital IC design, FPGA acceleration and AI hardware. I like taking on
   </tr>
   <tr>
     <td width="50%"><img src="./assets/card-ecg.svg" width="100%" alt="ECG arrhythmia detection with MS-ResNet and RR-interval fusion, IEEE COMPAS 2026"></td>
-    <td width="50%"><img src="./assets/card-pv.svg" width="100%" alt="Deep learning for photovoltaic lifecycle inspection with EL and IR imaging"></td>
+    <td width="50%"><a href="https://github.com/siamEEE/PV-Inspection-Robustness"><img src="./assets/card-pv.svg" width="100%" alt="PV inspection robustness: evaluation protocol, crystal-domain transfer and thermal representation study for photovoltaic defect classification"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/siamEEE/esp32-edge-vision-inventory"><img src="./assets/card-edge.svg" width="100%" alt="ESP32 edge vision inventory: TinyML and YOLO11n component recognition"></a></td>
@@ -59,7 +59,7 @@ I work on digital IC design, FPGA acceleration and AI hardware. I like taking on
 
 - **J. Mahtab** et al., "Finite-Resolution Beam Control for a 4×4 Millimeter-Wave Phased Array: Small-Aperture Quantization Effects and FPGA Implementation," *ICREST 2027*, Dhaka. Accepted. [code and data](https://github.com/siamEEE/mmwave-phased-array-fpga-beam-control)
 - **J. Mahtab** et al., ECG arrhythmia detection using MS-ResNet and RR-interval fusion on MIT-BIH, *IEEE COMPAS 2026*. Presented.
-- *In preparation:* dual-modality deep learning for photovoltaic defect inspection (EL + IR thermography).
+- *In preparation:* robustness of deep learning for photovoltaic defect inspection under protocol, crystal-domain and thermal-representation changes (EL + IR). [code and results](https://github.com/siamEEE/PV-Inspection-Robustness)
 
 ### `> activity`
 
